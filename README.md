@@ -1,2 +1,1 @@
-# Hello, World!
-# I study at MIREA
+# ПРОИЗВОЛЬНОЕ ИЗМЕНЕНИЕ
